@@ -8,9 +8,6 @@ alt="ilustração de um computador" width="400px" align="right">
   Tenho facilidade em aprender novas tecnologias, gosto de resolver problemas reais e estou sempre em evolução dentro da área de tecnologia.
 </p>
 
-<p align="left">
-  <strong>Linguagens:</strong> Python, JavaScript
-</p>
 
 <p align="left">
   <strong>Ferramentas e Tecnologias:</strong> Django, Flask, Docker, Linux, Git, Grafana, Zabbix
